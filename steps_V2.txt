@@ -1,0 +1,121 @@
+**Updated Step-by-Step Plan to Build the Coffee Shop POS System**  
+**(Now with Service Layer + Database – Clean Architecture Style)**
+
+This plan **fixes** the previous version to meet your new requirements:  
+- **Services** (separate business logic from UI and data access – perfect SRP & clean code).  
+- **Database** (persistent storage instead of in-memory lists – data survives program restarts).  
+
+We keep **100% of the original UML diagram** (no class names changed).  
+We only **add** helper service classes (allowed in the spec).  
+Console app remains simple. No GUI.
+
+**Recommended Tech Stack (choose once):**  
+- **C#** (.NET 8 console app) + Entity Framework Core + SQLite (file-based, zero setup).  
+- If you prefer Java, use Spring Boot console + JPA + H2 (same structure).  
+The plan below uses C# terms for clarity, but the steps are identical for Java.
+
+### Phase 0: Project Setup (15 minutes)
+- Create a new console application.
+- Create one file per UML class (CoffeeShop, Employee, Cashier, Manager, Customer, Order, MenuItem, BakeryItem, Beverage).
+- Add these **new service classes** (helper classes):  
+  - `MenuService`  
+  - `OrderService`  
+  - `CustomerService`  
+  - `SalesReportService`  
+- Add `AppDbContext` (your database context class).
+- Install the required database packages (EF Core + SQLite).
+- Create `Program.cs` with a simple main menu loop skeleton.
+- Goal: All files ready before you write any logic.
+
+### Phase 1: Database Layer (New – 45 minutes)
+1. Create `AppDbContext` that inherits from DbContext.
+2. Map **every domain class** from the UML as DbSet properties (MenuItem, Beverage, BakeryItem, Customer, Order, etc.).
+3. Configure relationships exactly as in the UML (one-to-many Order ↔ MenuItem, Customer ↔ Order, CoffeeShop manages everything via services).
+4. Add a `SeedData` method that runs once on first start (4 beverages + 3 bakery items + 2 loyalty customers + 1 Manager + 1 Cashier).
+5. Create a simple migration or `EnsureCreated()` so the database file (coffee.db) is created automatically.
+6. Test mentally: Database file appears and contains sample data after first run.
+
+### Phase 2: Service Layer (New – 60 minutes)
+Create these thin service classes. Each does **one thing only** and talks to the database via `AppDbContext`:
+
+1. `MenuService`  
+   - AddMenuItem, GetFullMenu, UpdateMenuItem, GetAllMenuItems (used by both Manager and Cashier).
+
+2. `OrderService`  
+   - CreateOrder, AddItemToOrder, IsStockEnough, OrderTotalPrice, ApplyDiscount, CompleteOrder (deducts stock), GetAllOrders.
+
+3. `CustomerService`  
+   - GetCustomerById, AddLoyaltyPoints, CheckIfMember.
+
+4. `SalesReportService`  
+   - GetEndOfDaySales (total revenue, order count, most popular items).
+
+Each service receives `AppDbContext` (injected or passed in constructor).  
+Keep every service method small (≤ 15 lines) and focused.
+
+### Phase 3: MenuItem Hierarchy (Abstraction + Inheritance + Polymorphism) – 30 minutes
+1. Implement abstract `MenuItem` + `BakeryItem` + `Beverage` exactly as in the UML.
+2. Put pricing logic (size multiplier for Beverage, base price for BakeryItem) inside the classes (polymorphism).
+3. Services will call these methods – no pricing logic leaks into services.
+
+### Phase 4: Customer + Order Classes – 40 minutes
+1. Implement `Customer` (add loyalty fields and methods).
+2. Implement `Order` (collection of items with quantities/sizes – composition).
+3. All data operations (save/load) are **delegated to the services** – Order and Customer stay pure domain objects.
+
+### Phase 5: Employee Hierarchy – 25 minutes
+1. Implement base `Employee` + `Cashier` + `Manager` exactly as in the UML.
+2. Move method signatures from the diagram into the correct child classes (they will call the appropriate **services** instead of doing work themselves).
+
+### Phase 6: CoffeeShop Class (Orchestrator) – 50 minutes
+1. Implement `CoffeeShop` exactly as shown in the UML.
+2. **Do NOT** store lists inside it anymore.
+3. Instead, inject or create the four services (`MenuService`, `OrderService`, `CustomerService`, `SalesReportService`).
+4. All methods in CoffeeShop now simply call the correct service (e.g., `coffeeShop.AddMenuItem()` → calls `menuService.AddMenuItem()`).
+5. This keeps CoffeeShop as the “facade” while services handle real work and database.
+
+### Phase 7: Console Menu System (UI Layer) – 40 minutes
+1. In `Program.cs`, build the exact menu structure from the spec:
+   - Main menu → Manager Mode / Cashier Mode / Exit
+   - Manager submenu (uses Manager + CoffeeShop + services)
+   - Cashier submenu (uses Cashier + CoffeeShop + services)
+2. Create one shared instance of `CoffeeShop` (which brings all services with it).
+3. All user input/output stays here – never mix UI with services or domain classes.
+4. Add friendly messages, numbered options, and “Press any key to continue”.
+
+### Phase 8: Polish, Error Handling & Final Checks – 45 minutes
+1. Add input validation in the UI layer only.
+2. Handle all edge cases (out of stock, invalid input, non-member discount, etc.).
+3. Make sure:
+   - Stock is updated **only** in `OrderService.CompleteOrder()`
+   - Loyalty discount uses `CustomerService`
+   - Sales report comes from `SalesReportService`
+   - Polymorphism works for pricing
+4. Run full flows:
+   - Manager adds/updates items → data saved to DB
+   - Cashier creates multiple orders → stock deducted, loyalty updated
+   - Restart program → all data still there
+   - Manager views end-of-day report
+5. Tick every acceptance criterion from the original spec.
+
+### Phase 9: Bonus (Optional – after everything works)
+- Add JSON export of sales report.
+- Create a simple `PaymentService`.
+- Add 3–5 unit tests for services (pricing, stock check, discount).
+
+### Recommended Schedule (2–3 days total)
+- **Day 1**: Phases 0–2 (Database + Services foundation)
+- **Day 2**: Phases 3–6 (Domain + CoffeeShop)
+- **Day 3 morning**: Phase 7 (Console UI)
+- **Day 3 afternoon**: Phase 8 (Testing & polish)
+
+### Key Benefits of This Updated Plan
+- Follows the **exact UML diagram**.
+- Services give you real clean code practice (each does one job).
+- Database makes it feel like a real app (persistent data).
+- CoffeeShop stays the main manager class but is now clean (no god-class).
+- Easy to test and extend later.
+
+Follow this exact sequence and you will end up with a professional-grade, clean, database-backed POS system that perfectly matches the diagram and the project spec.  
+
+Ready when you are — just say “start Phase 0” or ask for any clarification! 🚀

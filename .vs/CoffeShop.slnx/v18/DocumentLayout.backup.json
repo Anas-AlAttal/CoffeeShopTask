@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\CoffeShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 10,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Program.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Program.cs",
+              "RelativeToolTip": "CoffeShop\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T07:51:10.761Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Services\\ManagerService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
+              "RelativeToolTip": "CoffeShop\\Services\\ManagerService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwFEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:14:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Model\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
+              "RelativeToolTip": "CoffeShop\\Model\\Customer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:35:47.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Model\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Order.cs",
+              "RelativeToolTip": "CoffeShop\\Model\\Order.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA4wAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:14:56.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CashierService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Interfaces\\CashierService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
+              "RelativeToolTip": "CoffeShop\\Interfaces\\CashierService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:50:09.534Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 387,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
