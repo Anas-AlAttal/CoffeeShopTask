@@ -34,10 +34,7 @@ namespace CoffeShop.Model
             CustomerId = customerId;
         }
 
-        public void AddItemToOrder(int menuItemId, int quantity, CupSize cupSize = CupSize.None)
-        {
-            OrderItems.Add(new OrderItem { OrderId = Id, MenuItemId = menuItemId, Quantity = quantity, CupSize = cupSize }); 
-        }
+   
 
         //ToDo: make services for Order and move this method there
         public decimal CalculateTotalPrice(ICupSizePriceStrategy cupSizePriceStrategy)
@@ -51,16 +48,7 @@ namespace CoffeShop.Model
             }
             return total;
         }
-        //ToDo: Add methods to (calculate subtotal,remove item, apply discount)
-        public void RemoveItemFromOrder(MenuItem item)
-        {
-            OrderItems.RemoveAll(oi => oi.MenuItem == item);
-        }
-        
-        public void UpdateOrderState(OrderState newState)
-        {
-            State = newState;
-        }
+      
 
     }
 }

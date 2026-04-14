@@ -21,7 +21,7 @@
             Id = id;
             Position = position;
             StartDate = DateTime.Now;
-            Salary = salary;
+            SetSalary(salary);
         }
 
         public void SetName(string name)
@@ -33,5 +33,13 @@
             Name = name;
         }
 
+        public void SetSalary(decimal salary)
+        {
+            if (salary < 0)
+            {
+                throw new ArgumentException("Salary cannot be negative.");
+            }
+            Salary = salary;
+        }
     }
 }

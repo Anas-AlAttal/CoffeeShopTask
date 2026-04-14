@@ -1,25 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\CoffeShop\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\coffeshop\\coffeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\model\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\data\\stores\\sqllitestore\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\data\\stores\\sqllitestore\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\services\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\interfaces\\cashierservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|c:\\users\\user\\desktop\\preojects\\coffeshop\\coffeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D27F6F8-636F-37E3-7EFE-A70BBF5E97A2}|CoffeShop\\CoffeShop.csproj|solutionrelative:coffeshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -30,46 +42,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 10,
-          "SelectedChildIndex": 20,
+          "SelectedChildIndex": 22,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Program.cs",
               "RelativeDocumentMoniker": "CoffeShop\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Program.cs",
               "RelativeToolTip": "CoffeShop\\Program.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAYwCkAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-08T07:51:10.761Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ManagerService.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
-              "RelativeDocumentMoniker": "CoffeShop\\Services\\ManagerService.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
-              "RelativeToolTip": "CoffeShop\\Services\\ManagerService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwFEAAAAaAAAAAAAAAA==",
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Manager.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Model\\Manager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Manager.cs",
+              "RelativeToolTip": "CoffeShop\\Model\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T14:14:27.045Z",
+              "WhenOpened": "2026-04-14T06:37:18.565Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
-              "RelativeDocumentMoniker": "CoffeShop\\Model\\Customer.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
-              "RelativeToolTip": "CoffeShop\\Model\\Customer.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAUwAoAAAA7AAAAAAAAAA==",
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Employee.cs",
+              "RelativeToolTip": "CoffeShop\\Model\\Employee.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBcAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T13:35:47.648Z",
+              "WhenOpened": "2026-04-14T06:28:32.751Z",
               "EditorCaption": ""
             },
             {
@@ -138,29 +149,66 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Data\\Stores\\SqlLiteStore\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Data\\Stores\\SqlLiteStore\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Data\\Stores\\SqlLiteStore\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CoffeShop\\Data\\Stores\\SqlLiteStore\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:04:13.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Services\\ManagerService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Services\\ManagerService.cs",
+              "RelativeToolTip": "CoffeShop\\Services\\ManagerService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwFEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:14:27.045Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
+              "RelativeDocumentMoniker": "CoffeShop\\Model\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Customer.cs",
+              "RelativeToolTip": "CoffeShop\\Model\\Customer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:35:47.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Order.cs",
               "RelativeDocumentMoniker": "CoffeShop\\Model\\Order.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Model\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Model\\Order.cs",
               "RelativeToolTip": "CoffeShop\\Model\\Order.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAA4wAoAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-09T08:14:56.909Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "CashierService.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
               "RelativeDocumentMoniker": "CoffeShop\\Interfaces\\CashierService.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\preojects\\CoffeShop\\CoffeShop\\Interfaces\\CashierService.cs",
               "RelativeToolTip": "CoffeShop\\Interfaces\\CashierService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T09:50:09.534Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-09T09:50:09.534Z"
             }
           ]
         },
